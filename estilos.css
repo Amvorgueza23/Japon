@@ -1,0 +1,71 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ff9999;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado */
+header {
+    background-color: #d66161;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    width: 100%;
+}
+
+header img {
+    margin: 0 10px;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(Fuji2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; /* Evita la repetición */
+    padding: 40px;
+    min-height: 70vh;
+
+    font-family: "Josefin Sans", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 20px;
+    color: rgb(49, 27, 0);
+}
+
+/* Ajuste del contenido */
+.contenido {
+    display: flex;
+    align-items: center;
+    max-width: 900px;
+    text-align: justify;
+}
+
+.contenido img {
+    width: 300px;
+    height: 200px;
+    margin-right: 20px; /* Espacio entre la imagen y el texto */
+}
+
+/* Pie de página */
+footer {
+    background-color: #d66161;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+}
+
+

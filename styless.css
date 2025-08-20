@@ -1,0 +1,146 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ff9999;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;  /* Asegura que el body ocupe toda la pantalla */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado */
+header {
+    background-color: #d66161;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    width: 100%;
+}
+
+header img {
+    margin: 0 10px;
+}
+
+main {
+    flex-grow: 1;  /* Hace que el contenido principal ocupe el espacio disponible */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    font-family: "Josefin Sans", serif;
+    font-optical-sizing:auto;
+    font-style: normal;
+    font-size: 20px;
+    color: rgb(40, 22, 1);
+}
+
+/* Botón centrado */
+button {
+    background-color: #d66161;
+    color: white;
+    font-size: 18px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 200px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+/* Pie de página fijo en la parte inferior */
+footer {
+    background-color: #d66161;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+}
+
+/* Página de inicio con imagen de fondo */
+body.Inicio {
+    background-image: url('fondo_inicio.jpg'); /* Asegúrate de tener esta imagen */
+    background-size: cover;
+    background-position: center;
+}
+
+
+main {
+    background-image: url(adrian-gonzalez-simon-223438-unsplash.jpg);
+    background-size: cover;  /* Ajusta la imagen para que cubra todo el main */
+    background-position: center;  /* Centra la imagen */
+    background-repeat: no-repeat;  /* Evita que la imagen se repita */
+    padding: 20px; /* Espaciado interno para que el contenido no toque los bordes */
+    min-height: 60vh; /* Define una altura mínima para que la imagen tenga impacto visual */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Menú de botones */
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Estilos de los botones */
+.menu button {
+    background-color: #d66161;
+    color: white;
+    font-size: 18px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 200px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.menu button:hover {
+    background-color: #b44d4d;
+}
+
+/* Estilo del perfil del autor */
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 600px;
+    margin: auto;
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* Estilo de la galería */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.galeria img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.1);
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<header>
+    <img src="bandera.jpg" alt="">
+    <h1>Cultura Japonesa</h1>
+    <img src="bandera.jpg" alt="">
+</header>
+<body>
+    <h2>Bienvenido</h2>
+    <button type="button"> <img src="Inicio.jpg" alt=""></button>
+    <img src="adrian-gonzalez-simon-223438-unsplash.jpg" alt="">
+</body>
+
+<footer>@mi sitio web</footer>
+</html>
